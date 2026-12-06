@@ -43,3 +43,7 @@ Bu depo, araştırmacılar ve Teleut mirasına ilgi duyanlar için bir açık ka
 
 ## 🤝 Katkı Sağlama
 Teleut kültürü üzerine çalışan akademisyenler, dilbilimciler ve saha araştırmacıları; yeni veriler ve analizler ekleyerek bu çekirdeği büyütebilirler. Katkılar için `05_Dijital_Miras_Yonetimi` altındaki rehberi takip ediniz.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
