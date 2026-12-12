@@ -44,10 +44,12 @@ Bu depo, araştırmacılar ve Teleut mirasına ilgi duyanlar için bir açık ka
 ## 🤝 Katkı Sağlama
 Teleut kültürü üzerine çalışan akademisyenler, dilbilimciler ve saha araştırmacıları; yeni veriler ve analizler ekleyerek bu çekirdeği büyütebilirler. Katkılar için `05_Dijital_Miras_Yonetimi` altındaki rehberi takip ediniz.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Software & Open Source" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
